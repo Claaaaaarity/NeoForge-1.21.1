@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-12 14:44",
-  "generatedAt": "2026-12-12T14:44:24",
+  "packVersion": "2026-12-12 14:56",
+  "generatedAt": "2026-12-12T14:56:23",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -70,6 +70,11 @@
       "size": 101171
     },
     {
+      "name": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "size": 75804
+    },
+    {
       "name": "appliedenergistics2-19.2.20.jar",
       "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077",
       "size": 8242323
@@ -83,6 +88,11 @@
       "name": "balm-neoforge-1.21.1-21.0.68.jar",
       "sha256": "41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5",
       "size": 786009
+    },
+    {
+      "name": "beekeeperhut-neoforge-3.0.5+mc1.21.1.jar",
+      "sha256": "b68b4400b15a149117656c9ba950bea5f4b06affe47d82f5eab1dc8a634c995b",
+      "size": 96290
     },
     {
       "name": "collective-1.21.1-8.90.jar",
@@ -220,6 +230,16 @@
       "size": 347845
     },
     {
+      "name": "minecraftdungeonsv1-9.0.1-neoforge-1.21.1.jar",
+      "sha256": "dc9cd3ab3cd0b86b091069092887573a11e42bba821600a4e0e2bb2f248431c4",
+      "size": 1277156
+    },
+    {
+      "name": "moreenchantments-1.2.1.jar",
+      "sha256": "8be3443503641efdc8589ce373d5db8c5060de8c4f2cdaa9260d02374db5f396",
+      "size": 109093
+    },
+    {
       "name": "ntgl-1.21.1-3.2.0.jar",
       "sha256": "38c3a93426c44195b7cdb0773b2d4554496bcc57f994f19779714e03b0bf0122",
       "size": 3965533
@@ -263,6 +283,16 @@
       "name": "treeharvester-1.21.1-11.1.jar",
       "sha256": "46edf78c9abf002585ec6b8f83914ab5e4c5d07d1e8017b0d29f99c2a7d33441",
       "size": 167589
+    },
+    {
+      "name": "u_team_core-neoforge-1.21.1-5.6.2.384.jar",
+      "sha256": "801e8644f13165cb465aa1ac29128aada3890af6195d504faabab5ccf3e83426",
+      "size": 579911
+    },
+    {
+      "name": "useful_backpacks-neoforge-1.21.1-3.0.2.129.jar",
+      "sha256": "981d07b96f47c9bfe3a73a731c205416e73c24859cedd7e4d9526ee75e6603fc",
+      "size": 184188
     },
     {
       "name": "veinminer-neoforge-2.14.1+1.21.1.jar",
