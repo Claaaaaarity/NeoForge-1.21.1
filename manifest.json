@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-12 15:16",
-  "generatedAt": "2026-12-12T15:16:47",
+  "packVersion": "2026-12-12 15:28",
+  "generatedAt": "2026-12-12T15:28:06",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -23,6 +23,16 @@
       "name": "ApothicSpawners-1.21.1-1.4.0.jar",
       "sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
       "size": 129784
+    },
+    {
+      "name": "ChickenChunks-1.21.1-2.12.0.103.jar",
+      "sha256": "23e35201d5e6ea7e2b17272a101f766d6454103e44c56a2fb0c89fbc7081f213",
+      "size": 125372
+    },
+    {
+      "name": "CodeChickenLib-1.21.1-4.6.1.529.jar",
+      "sha256": "8c453d5c49092860e9d7a692eb858ea54c15d0f9598daae524f9590f8edf276f",
+      "size": 1538382
     },
     {
       "name": "Create-Structures-Arise-1.21.1-NeoForge-176.49.49.jar",
