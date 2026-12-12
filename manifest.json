@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-12 15:09",
-  "generatedAt": "2026-12-12T15:09:05",
+  "packVersion": "2026-12-12 15:16",
+  "generatedAt": "2026-12-12T15:16:47",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -178,6 +178,11 @@
       "name": "exposure-neoforge-1.21.1-1.9.21.jar",
       "sha256": "4d8bbb335523e10fd2d11eeaac3a0356c8c542f61620d5853b2ddfbe39c4276a",
       "size": 2206630
+    },
+    {
+      "name": "friendsandfoes-neoforge-5.0.7+mc1.21.1.jar",
+      "sha256": "1924ccc21efaf78afbb60ec7ae9edc6d96957e7446f8d9960ee1be81ba19c8ad",
+      "size": 5294929
     },
     {
       "name": "geckolib-neoforge-1.21.1-4.9.6.jar",
