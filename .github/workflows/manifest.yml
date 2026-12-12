@@ -1,0 +1,81 @@
+name: Build manifest
+
+on:
+  push:
+    paths:
+      - 'mods/**'
+      - '.github/workflows/manifest.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate manifest.json
+        run: |
+          python3 - <<'PY'
+          import os, hashlib, json, datetime, sys
+
+          mods_dir = 'mods'
+          if not os.path.isdir(mods_dir):
+              print('Нет папки mods — нечего собирать')
+              sys.exit(1)
+
+          files = []
+          too_big = []
+          for name in sorted(os.listdir(mods_dir)):
+              path = os.path.join(mods_dir, name)
+              if not os.path.isfile(path) or not name.lower().endswith('.jar'):
+                  continue
+              size = os.path.getsize(path)
+              if size > 100 * 1024 * 1024:
+                  too_big.append((name, size))
+              h = hashlib.sha256()
+              with open(path, 'rb') as f:
+                  for chunk in iter(lambda: f.read(1024 * 1024), b''):
+                      h.update(chunk)
+              files.append({'name': name, 'sha256': h.hexdigest(), 'size': size})
+
+          if too_big:
+              for name, size in too_big:
+                  print(f'::error file=mods/{name}::Файл больше 100 МБ ({size / 1048576:.1f} МБ), GitHub его не примет')
+              sys.exit(1)
+
+          if not files:
+              print('В mods нет jar-файлов')
+              sys.exit(1)
+
+          repo = os.environ['GITHUB_REPOSITORY']
+          branch = os.environ.get('GITHUB_REF_NAME') or 'main'
+          now = datetime.datetime.now(datetime.timezone.utc)
+
+          manifest = {
+              'packVersion': now.strftime('%Y-%m-%d %H:%M'),
+              'generatedAt': now.strftime('%Y-%m-%dT%H:%M:%S'),
+              'urlBase': f'https://raw.githubusercontent.com/{repo}/{branch}/mods',
+              'prune': True,
+              'files': files,
+          }
+
+          with open('manifest.json', 'w', encoding='utf-8') as f:
+              json.dump(manifest, f, ensure_ascii=False, indent=2)
+
+          total = sum(x['size'] for x in files)
+          print(f'OK: {len(files)} файлов, {total / 1048576:.1f} МБ')
+          PY
+
+      - name: Commit manifest.json
+        run: |
+          git config user.name "manifest-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add manifest.json
+          if git diff --cached --quiet; then
+            echo "Манифест не изменился"
+          else
+            git commit -m "chore: update manifest"
+            git push
+          fi
