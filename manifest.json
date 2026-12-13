@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-12 15:28",
-  "generatedAt": "2026-12-12T15:28:06",
+  "packVersion": "2026-12-13 16:29",
+  "generatedAt": "2026-12-13T16:29:37",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -183,6 +183,11 @@
       "name": "dynamiclights-v1.9.3-mod.jar",
       "sha256": "055b07436bc0c4f175345657e09e5375a529520aa1f9d06af557b413d7815fc6",
       "size": 426439
+    },
+    {
+      "name": "enderio-8.2.14-beta.jar",
+      "sha256": "1f6131db148b9bff5faa2c8678bcea0f5e8a097557d65119df7ced8db090856d",
+      "size": 6675311
     },
     {
       "name": "exposure-neoforge-1.21.1-1.9.21.jar",
