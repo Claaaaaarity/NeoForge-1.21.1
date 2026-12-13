@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-13 16:29",
-  "generatedAt": "2026-12-13T16:29:37",
+  "packVersion": "2026-12-13 20:52",
+  "generatedAt": "2026-12-13T20:52:16",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -213,6 +213,11 @@
       "name": "guideme-21.1.22.jar",
       "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d",
       "size": 9332340
+    },
+    {
+      "name": "ic2pumpfix-1.0.0.jar",
+      "sha256": "eba5a6f0b86ae8c1731f7ac402477809ca656d774c41754a46845af2640c135b",
+      "size": 3516
     },
     {
       "name": "immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
