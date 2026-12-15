@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-13 21:07",
-  "generatedAt": "2026-12-13T21:07:22",
+  "packVersion": "2026-12-15 16:36",
+  "generatedAt": "2026-12-15T16:36:13",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -43,6 +43,11 @@
       "name": "Create_Warnautics-1.0.8-1.21.1.jar",
       "sha256": "fa2dc2d204d3bb7b74a280ce7051e7b028ca98e3cfeaa877d98f8e52bfcc7311",
       "size": 3158935
+    },
+    {
+      "name": "FarmersDelight-1.21.1-1.3.4.jar",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "size": 3160490
     },
     {
       "name": "Immersive-Vehicles-1.21.1-24.0.0.jar",
@@ -178,6 +183,16 @@
       "name": "curios-neoforge-9.6.1-1.21.1.jar",
       "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
       "size": 411934
+    },
+    {
+      "name": "delightfulcreators-1.2.1.jar",
+      "sha256": "a639782d829bac212567b0bb07bbcc3f2d98f2a3d1e37d87111bcfccf1765aa8",
+      "size": 413017
+    },
+    {
+      "name": "displaydelight-1.7.0.jar",
+      "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c",
+      "size": 1144367
     },
     {
       "name": "dynamiclights-v1.9.3-mod.jar",
