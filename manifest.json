@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-15 16:36",
-  "generatedAt": "2026-12-15T16:36:13",
+  "packVersion": "2026-12-16 13:20",
+  "generatedAt": "2026-12-16T13:20:19",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -128,6 +128,11 @@
       "name": "create-automotives-1.21.1-V2.jar",
       "sha256": "181a499513945b7090933de4d7ce4ab79d57f0ee336e77b498d8ffd2d7aa761f",
       "size": 8195469
+    },
+    {
+      "name": "create-collision-fix-1.0.0.jar",
+      "sha256": "0db69ea01687f93c5f7f2268ce3306f8bef2c813b18da3faa0fd503ce9765783",
+      "size": 3191
     },
     {
       "name": "create-gunsmithing-1.21.1-1.4.9.jar",
