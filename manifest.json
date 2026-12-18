@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-16 13:20",
-  "generatedAt": "2026-12-16T13:20:19",
+  "packVersion": "2026-12-18 11:13",
+  "generatedAt": "2026-12-18T11:13:46",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -65,6 +65,11 @@
       "size": 73375667
     },
     {
+      "name": "MoreVillagers-Re-1.21.1-neoforge-1.26.11.2.jar",
+      "sha256": "185d87a9798017c4ae0f61e2ac4816916bbb60f3b4aa93040837e0284c9be5f0",
+      "size": 491237
+    },
+    {
       "name": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
       "size": 73938
@@ -78,6 +83,21 @@
       "name": "Placebo-1.21.1-9.9.4.jar",
       "sha256": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0",
       "size": 326063
+    },
+    {
+      "name": "Quark-4.1-490.jar",
+      "sha256": "adb7445c1a7a0fdf27b5d5ab36e5b691303cbb477de274211935ab6cca912a29",
+      "size": 13843829
+    },
+    {
+      "name": "Villager-API-1.21.1-neoforge-1.26.11.3.jar",
+      "sha256": "2245890580e12c68b74cfa2302a039f0739353224a8197c6ccbe2dc2ee4e7603",
+      "size": 251658
+    },
+    {
+      "name": "Zeta-1.1-41.jar",
+      "sha256": "b33193ef4fb9ee7a66c45ab9b3d6e0ec2210f7acdd4442122a862ae5d61e3060",
+      "size": 763764
     },
     {
       "name": "anvilcore-3.0-neoforge-1.21.1.jar",
@@ -240,6 +260,11 @@
       "size": 3518
     },
     {
+      "name": "idas-1.14.0+1.21.1-neoforge.jar",
+      "sha256": "36df60a527352005bbffd851e1e29bd31ab5e6404d5396dda67cf17bc38dd0af",
+      "size": 14506561
+    },
+    {
       "name": "immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
       "sha256": "27c8e60eb1b86eeb12ab916af0d057a08cb64df5cc4a38616a370b42c00a311d",
       "size": 2543237
@@ -248,6 +273,16 @@
       "name": "industrialcraft2-modern-0.1.34.jar",
       "sha256": "26b7bd51e5cfb7311aa9049197b6fd8a4931fd191e17d00c66b6ad33d74e6ec4",
       "size": 5133629
+    },
+    {
+      "name": "integrated_api-neoforge-1.21.1-1.10.1.jar",
+      "sha256": "7621a4dc9e76382db4f215564e7eb86b0a3b8328d02610fc5a49cba3485401b6",
+      "size": 504189
+    },
+    {
+      "name": "integrated_villages-1.4.0+1.21.1-neoforge.jar",
+      "sha256": "2d99714760fe10a3b9d6c84af0949ff406c87c26ba66bb7b5bfa4769c54e0dd2",
+      "size": 4882325
     },
     {
       "name": "invtweaks-1.21.1-1.4.0.jar",
@@ -278,6 +313,11 @@
       "name": "minecraftdungeonsv1-9.0.1-neoforge-1.21.1.jar",
       "sha256": "dc9cd3ab3cd0b86b091069092887573a11e42bba821600a4e0e2bb2f248431c4",
       "size": 1277156
+    },
+    {
+      "name": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "sha256": "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683",
+      "size": 2394413
     },
     {
       "name": "moreenchantments-1.2.1.jar",
@@ -313,6 +353,11 @@
       "name": "sodium-neoforge-0.8.13-1.21.1.jar",
       "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
       "size": 1292934
+    },
+    {
+      "name": "supplementaries-1.21.1-4.1.7-neoforge.jar",
+      "sha256": "dc4d388d652d066b613c621492b90c467046556c79db83a059adf3a66c94dba3",
+      "size": 13947648
     },
     {
       "name": "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
