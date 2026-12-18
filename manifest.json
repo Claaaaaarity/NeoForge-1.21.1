@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-18 11:56",
-  "generatedAt": "2026-12-18T11:56:46",
+  "packVersion": "2026-12-18 12:10",
+  "generatedAt": "2026-12-18T12:10:24",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -255,9 +255,9 @@
       "size": 9332340
     },
     {
-      "name": "ic2certusdust-1.1.0.jar",
-      "sha256": "589d82073b66b90e96dc4cf6148cce609a698dcff706ff147ea9aa04ffa8c6ea",
-      "size": 2868
+      "name": "ic2certusdust-1.2.0.jar",
+      "sha256": "414dcc660b11d714fac5adc62537e9e2f6ac50d5349a5660a888374121b6a1e9",
+      "size": 7051
     },
     {
       "name": "ic2pumpfix-1.0.1.jar",
