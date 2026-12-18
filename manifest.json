@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-18 12:40",
-  "generatedAt": "2026-12-18T12:40:26",
+  "packVersion": "2026-12-18 16:33",
+  "generatedAt": "2026-12-18T16:33:59",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -65,6 +65,11 @@
       "size": 73375667
     },
     {
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "size": 11976009
+    },
+    {
       "name": "MoreVillagers-Re-1.21.1-neoforge-1.26.11.2.jar",
       "sha256": "185d87a9798017c4ae0f61e2ac4816916bbb60f3b4aa93040837e0284c9be5f0",
       "size": 491237
@@ -98,6 +103,11 @@
       "name": "Zeta-1.1-41.jar",
       "sha256": "b33193ef4fb9ee7a66c45ab9b3d6e0ec2210f7acdd4442122a862ae5d61e3060",
       "size": 763764
+    },
+    {
+      "name": "ae2jeiintegration-1.2.1.jar",
+      "sha256": "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b",
+      "size": 91710
     },
     {
       "name": "anvilcore-3.0-neoforge-1.21.1.jar",
