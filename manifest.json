@@ -1,6 +1,6 @@
 {
-  "packVersion": "2026-12-19 19:24",
-  "generatedAt": "2026-12-19T19:24:14",
+  "packVersion": "2026-12-20 17:56",
+  "generatedAt": "2026-12-20T17:56:21",
   "urlBase": "https://raw.githubusercontent.com/Claaaaaarity/NeoForge-1.21.1/main/mods",
   "prune": true,
   "files": [
@@ -53,6 +53,11 @@
       "name": "Immersive-Vehicles-1.21.1-24.0.0.jar",
       "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251",
       "size": 6131756
+    },
+    {
+      "name": "Immersive-Vehicles-1.21.1-25.0.0.jar",
+      "sha256": "97066ed9a36947ba4cd123b43d8414888b6e0fb3a856b35cc627856ef6cda036",
+      "size": 6755072
     },
     {
       "name": "KotlinLangForge-2.20.2-neoforge.jar",
